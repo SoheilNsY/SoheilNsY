@@ -1,16 +1,36 @@
-## Hi there 👋
+👋 Hi, I'm Soheil
 
-<!--
-**SoheilNsY/SoheilNsY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 12th-grade student | Math Stream
+💻 Passionate about programming & software development
 
-Here are some ideas to get you started:
+🛠 Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+C# (Windows Forms, Console, ASP.NET Core)
+
+Microsoft Office & IT Skills
+
+SQL Server & Database Management
+
+📂 Projects
+
+🚀 Inventory Management System
+ – ASP.NET Core MVC inventory system
+
+🧮 Simple Calculator
+ – Basic C# calculator
+📇 Contact Book
+ – Manage contacts with C# and SQL Server
+🎯 Goals
+
+Build full-featured web apps with ASP.NET Core
+
+Master database design & Entity Framework
+
+Work on real-world projects & team collaborations
+
+📫 Contact
+
+✉
+ | 🔗 LinkedIn / Telegram:SoheylMx / Instagram:SoheilNsY
+
+⭐ If you like my projects, feel free to give them a Star
